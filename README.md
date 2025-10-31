@@ -1,2 +1,2 @@
-# Vetabiz
-Grupo Empresarial
+# VetaBiz
+Consultoría Oficial
